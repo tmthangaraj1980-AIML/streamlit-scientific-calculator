@@ -1,18 +1,23 @@
 # 🔬 Streamlit Scientific Calculator
 
-This is a Scientific Calculator built using Streamlit.
+A mini project built using **Python** and **Streamlit**.
 
 ## 🚀 Features
-- Basic operations (Add, Subtract, Multiply, Divide)
-- Scientific functions (Power, Square Root, Trigonometry, Log)
-- Dynamic input fields based on operation
+- Addition
+- Subtraction
+- Multiplication
+- Division
+- Power
+- Square Root
+- Sine, Cosine, Tangent
+- Logarithm
+- Dynamic input fields based on selected operation
 
 ## 🛠️ Tech Stack
 - Python
 - Streamlit
+- Math library
 
-## ▶️ Run the App
-py -m streamlit run calculator.py
-
-## 👨‍💻 Author
-Thangaraj
+## ▶️ How to Run
+```bash
+streamlit run calculator.py
